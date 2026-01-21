@@ -12,6 +12,10 @@ import NewOrderPage from "./pages/dashboard/orders/new";
 import LearningHubPage from "./pages/dashboard/learning";
 import MessagesPage from "./pages/dashboard/messages";
 import NotFound from "./pages/NotFound";
+import Orders from "./pages/dashboard/Orders";
+import Patients from "./pages/dashboard/Patients";
+import PatientDetail from "./pages/dashboard/PatientDetail";
+import Learning from "@/pages/learning/Learning";
 import OrderDetailsPage from "./pages/dashboard/orders/[id]";
 
 const queryClient = new QueryClient();
@@ -26,6 +30,11 @@ const App = () => (
           <Route path="/" element={<Index />} />
           <Route path="/auth" element={<Auth />} />
           <Route path="/dashboard" element={<Dashboard />} />
+          <Route path="/dashboard/orders" element={<Orders />} />
+          <Route path="/dashboard/patients" element={<Patients />} />
+          <Route path="/dashboard/patients/:patientId" element={<PatientDetail />} />
+          <Route path="/learning" element={<Learning />} />
+          {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="/dashboard/orders/new" element={<NewOrderPage />} />
           <Route path="/dashboard/orders/:id" element={<OrderDetailsPage />} />
           <Route path="/dashboard/orders" element={<OrdersPage />} />

@@ -41,6 +41,7 @@ export type Database = {
           patient_id: string
           phone?: string | null
           status?: string
+          type?: string
           type: string
           uploads?: Json | null
         }
@@ -96,7 +97,7 @@ export type Database = {
           email?: string | null
           first_name: string
           id?: string
-          last_name: string
+          last_name?: string
           phone?: string | null
         }
         Update: {
@@ -262,7 +263,6 @@ export type TablesUpdate<
       }
       ? U
       : never
-    : never
 
 export type Enums<
   PublicEnumNameOrOptions extends
